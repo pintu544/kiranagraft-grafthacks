@@ -1,0 +1,9 @@
+node_modules/
+.next/
+.vercel/
+.graftcode/
+__pycache__/
+*.log
+.env*
+spec/
+STATUS-*.md
