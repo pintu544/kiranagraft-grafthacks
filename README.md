@@ -1,5 +1,7 @@
 # KiranaGraft
 
+**Live demo:** https://kiranagraft-grafthacks.vercel.app
+
 A December 2026 prep prototype for a kirana restock workflow. This is not the January hackathon submission: the problem statements are expected on 15 January 2027, and the product must be adapted then. The browser UI uses deterministic synthetic inventory, mirrors forecasting and expiry estimates in JavaScript, and labels its gateway trace as simulated. Shelf life and supplier on-time reliability are synthetic assumptions. Reorder planning adjusts lead demand for reliability and caps new stock against shelf life; waste-at-risk is estimated from smoothed daily demand. Supplier messages are generated locally for review and copy/paste, and are never sent automatically. No order or message is actually sent.
 
 ## Local web demo
